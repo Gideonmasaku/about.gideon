@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/*
+ * Theme tokens (Tailwind v4 has no tailwind.config file; the theme lives here).
+ * Colours come from Tailwind's built-in zinc scale only; there are no custom colour values.
+ */
+@theme inline {
+  --font-sans: var(--font-albert-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-albert-sans), ui-sans-serif, system-ui, sans-serif;
+}
